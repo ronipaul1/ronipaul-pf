@@ -28,6 +28,7 @@ function App() {
           </main>
           <Footer />
         </ReactLenis>
+        <Analytics />
       </div>
       <Analytics />
     </ThemeProvider>
