@@ -1,5 +1,6 @@
 import { lazy, Suspense, useCallback, useEffect, useState } from "react";
 import ReactLenis from "lenis/react";
+import { Analytics } from "@vercel/analytics/react";
 import { ThemeProvider } from "./theme/ThemeProvider";
 import { EXPERIENCE_STATION_ENABLED } from "./data/profile";
 import { Header } from "./components/Header/Header";
@@ -158,6 +159,7 @@ function App() {
           />
         </Suspense>
       )}
+      <Analytics />
     </ThemeProvider>
   );
 }
