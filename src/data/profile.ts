@@ -2,10 +2,14 @@
 // Every value here is real information provided by Roni Paul or verified
 // from his public GitHub/live-demo pages — nothing here is invented.
 
+/** Configurable toggle so Experience Terminal / work history can be reactivated anytime. */
+export const EXPERIENCE_STATION_ENABLED = false;
+
 export const profile = {
   name: "Roni Paul",
   initials: "RP",
   avatar: "/assets/avatar.jpg",
+  boardingPhoto: "/assets/roni-paul.webp",
   role: "Frontend Developer",
   specialty: "Frontend Developer & Vibe Coder",
   location: "Kolkata, West Bengal",
@@ -13,8 +17,27 @@ export const profile = {
   email: "ronipaul326@gmail.com",
   github: "https://github.com/ronipaul1",
   linkedin: "https://linkedin.com/in/roni-paul-dev",
-  currentRole: "Frontend Developer Intern",
-  currentCompany: "ApexPlanet",
+  currentRole: "BCA (Hons.) Student",
+  currentCompany: "Brainware University",
+};
+
+export const startup = {
+  name: "GetMe",
+  role: "Founder & Developer",
+  url: "https://getme-share.vercel.app/",
+  logo: "/assets/getme-logo.webp",
+  tagline: "Peer-to-peer WebRTC file-sharing platform",
+};
+
+export const boardingMeta = {
+  trainName: "RP Developer Express",
+  origin: "Home Junction",
+  destination: "Connect Terminal",
+  platform: "01",
+  routeSummary: EXPERIENCE_STATION_ENABLED ? "9 Stations" : "8 Stations",
+  tagline: "Every station tells a part of my story.",
+  shortIntro:
+    'I build modern web experiences with clean interfaces and solid fundamentals — exploring AI-assisted, "vibe coded" workflows to move faster without losing craft.',
 };
 
 export const education = {
@@ -24,11 +47,10 @@ export const education = {
 };
 
 export const experience = {
-  title: "Frontend Developer Intern",
-  company: "ApexPlanet",
-  period: "Present",
-  description:
-    "Currently interning as a frontend developer, contributing to real-world frontend tasks and working with a live product codebase alongside the ApexPlanet team.",
+  title: "",
+  company: "",
+  period: "",
+  description: "",
 };
 
 export const skills = {
@@ -89,7 +111,8 @@ export const projects: Project[] = [
 export const navLinks = [
   { name: "Home", href: "#home" },
   { name: "About", href: "#about" },
-  { name: "Experience", href: "#experience" },
+  ...(EXPERIENCE_STATION_ENABLED ? [{ name: "Experience", href: "#experience" }] : []),
+  { name: "Education", href: "#education" },
   { name: "Skills", href: "#skills" },
   { name: "Projects", href: "#projects" },
   { name: "Contact", href: "#contact" },

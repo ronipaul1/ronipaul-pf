@@ -1,11 +1,11 @@
 import { SectionHeading } from "../shared/SectionHeading";
 import { Reveal } from "../shared/Reveal";
 import { profile } from "../../data/profile";
-import { GraduationCap, Briefcase, MapPin, Sparkles } from "lucide-react";
+import { GraduationCap, Layers, MapPin, Sparkles } from "lucide-react";
 
 const infoBlocks = [
   { icon: GraduationCap, label: "Currently", value: "BCA (Hons.) Student" },
-  { icon: Briefcase, label: "Interning at", value: "ApexPlanet" },
+  { icon: Layers, label: "Building", value: "GetMe (P2P Sharing)" },
   { icon: MapPin, label: "Based in", value: profile.location },
   { icon: Sparkles, label: "Exploring", value: "AI-assisted / Vibe Coding" },
 ];
@@ -24,11 +24,11 @@ export function AboutSection() {
               experimenting with new ways to turn ideas into working applications.
             </p>
             <p>
-              I&apos;m currently working as a Frontend Developer Intern at ApexPlanet, where I&apos;m gaining hands-on 
-              experience with a real product codebase and understanding how development works beyond personal projects.
+              Through personal projects and building my peer-to-peer file-sharing platform GetMe, I focus on 
+              clean user interfaces, responsive architecture, and practical web engineering from the ground up.
             </p>
             <p>
-              I&apos;m also exploring AI-assisted development and what people call "vibe coding" — using AI as a 
+              I&apos;m also exploring AI-assisted development and what people call &quot;vibe coding&quot; — using AI as a 
               development partner to experiment, prototype, and solve problems faster while 
               still making the technical decisions myself. I&apos;m looking for opportunities where I can keep building, 
               learn from experienced developers, and contribute to real products.

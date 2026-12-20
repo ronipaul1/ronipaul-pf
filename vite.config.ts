@@ -18,4 +18,22 @@ export default defineConfig({
       "@": path.resolve(__dirname, "./src"),
     },
   },
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          if (id.includes("node_modules/three/") || id.includes("node_modules/three-stdlib/")) {
+            return "three-core";
+          }
+          if (id.includes("node_modules/@react-three/")) {
+            return "r3f-ecosystem";
+          }
+          if (id.includes("node_modules/framer-motion/") || id.includes("node_modules/lucide-react/")) {
+            return "ui-motion";
+          }
+          return undefined;
+        },
+      },
+    },
+  },
 });

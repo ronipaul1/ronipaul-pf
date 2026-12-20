@@ -1,6 +1,6 @@
 import { useRef, useState, useCallback } from "react";
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
-import { profile, experience } from "../../data/profile";
+import { profile, startup } from "../../data/profile";
 
 // Deterministic pseudo-barcode bars derived from the name, so it's a stable
 // decorative motif rather than random noise on every render.
@@ -146,9 +146,9 @@ export function IDCard() {
               <dd className="text-accent-2 font-medium mt-0.5">● {profile.status}</dd>
             </div>
             <div className="col-span-2">
-              <dt className="mono text-muted uppercase tracking-wider text-[10px]">Currently</dt>
+              <dt className="mono text-muted uppercase tracking-wider text-[10px]">Startup</dt>
               <dd className="text-fg mt-0.5">
-                {experience.title} @ {experience.company}
+                {startup.name} — {startup.role}
               </dd>
             </div>
           </dl>

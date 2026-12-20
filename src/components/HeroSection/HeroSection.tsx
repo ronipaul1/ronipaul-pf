@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { ArrowRight, Mail } from "lucide-react";
 import { IDCard } from "../IDCard/IDCard";
 
-const tags = ["Vibe Coder", "BCA Student", "Builder", "Intern"];
+const tags = ["Vibe Coder", "BCA Student", "Builder", "Founder · GetMe"];
 
 export function HeroSection() {
   return (
